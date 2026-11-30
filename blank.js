@@ -75,25 +75,33 @@ window.eelib.pages = [
     },
     {
         id: 'media',
-        title: 'Медиа',
+        title: 'Media',
         icon: 'img/ui/image.svg',
         leftBtn: 'back',
     },
     {
         id: 'tables',
-        title: 'Таблицы',
+        title: 'Tables',
         icon: 'img/ui/list/list.svg',
         leftBtn: 'back',
     },
     {
         id: 'settings',
-        title: 'Настройки',
+        title: 'Settings',
         icon: 'img/ui/settings.svg',
         noBottom: true,
     },
 ]
 
-window.eelib.translations = {}
+window.eelib.translations = {
+    "ru": {
+        "Main": "Главная",
+        "Demo": "Демо",
+        "About": "О нас",
+        "More": "Ещё",
+        "Settings": "Настройки",
+    }
+}
 
 window.eelib.settingsConfig = {
     storageKey: 'appSettings',
